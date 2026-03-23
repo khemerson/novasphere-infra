@@ -1,0 +1,16 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+!*.tfvars.example
+crash.log
+# Ansible
+*.retry
+hosts_generated.yml
+.vault_pass
+# Secrets et credentials
+.env
+*.pem
+*.key
+
